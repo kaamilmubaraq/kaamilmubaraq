@@ -1,6 +1,6 @@
 # Kaamil カーミル
 
-Computer Engineering student in Japan.
+Computer Engineering student in Japan.　(Kyushu Univeristy EECS CO28)
 
 
 📍 Japan  
