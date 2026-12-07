@@ -33,6 +33,19 @@ runs on the user's device, so files never leave it. Designed, built and shipped 
 - **Testing:** Vitest (1,100+ engine tests), Biome, browser checks on phone and desktop sizes
 - **Open source:** the tool engines are public in [kitdino-tools](https://github.com/kaamilmubaraq/kitdino-tools)
 
+### [kitdino code](https://code.kitdino.com): a free coding-interview roadmap · [Open source](https://github.com/kaamilmubaraq/kitdino-code) · [Windows and Mac app](https://github.com/kaamilmubaraq/kitdino-code/releases/latest)
+
+A free roadmap for coding-interview practice: 450 problems across Blind 75, Core 150 and Extended 250, each with an
+original write-up, hints, an explanation and solutions, plus a code runner in the browser. No accounts; progress stays
+on the device. Designed, built and shipped end to end.
+
+- **Web:** Astro, React 19, TypeScript, Tailwind CSS, React Flow roadmap, CodeMirror editor
+- **In the browser:** Python (Pyodide, WebAssembly) and JavaScript run in Web Workers and are checked against each problem's examples
+- **Desktop:** Tauri 2 (Rust) app for Windows and Mac, Mac build signed and notarized on GitHub Actions
+- **Infra:** Cloudflare Workers static assets
+- **Open source:** the roadmap engine, problem statements and runner harness are in [kitdino-tools](https://github.com/kaamilmubaraq/kitdino-tools)
+- **Coming soon:** the remaining problems and company-tagged question lists
+
 ### [GoTranslate](https://github.com/kaamilmubaraq/GoTranslate)
 
 An open-source Japanese document OCR, translation and vocabulary workspace. The base version was first built in 2022.
@@ -125,6 +138,18 @@ PDF・画像・動画・音声・LaTeX・開発者向け・学生向けなど、
 - **インフラ：** Cloudflare Workers・R2、GitHub Actionsによるリリース
 - **テスト：** Vitest（1,100件以上のエンジンテスト）、Biome、スマートフォン・PCサイズでのブラウザ確認
 - **オープンソース：** ツールのエンジンを[kitdino-tools](https://github.com/kaamilmubaraq/kitdino-tools)で公開
+
+### [kitdino code](https://code.kitdino.com)：無料のコーディング面接対策ロードマップ · [オープンソース](https://github.com/kaamilmubaraq/kitdino-code) · [Windows・Macアプリ](https://github.com/kaamilmubaraq/kitdino-code/releases/latest)
+
+Blind 75・Core 150・Extended 250の450問を、独自に書いた問題文・ヒント・解説・解答とブラウザ上のコード実行環境つきで
+提供する無料の学習ロードマップ。アカウント不要で、進捗は端末内にだけ保存されます。設計から開発、公開まで一貫して担当。
+
+- **Web：** Astro、React 19、TypeScript、Tailwind CSS、React Flowによるロードマップ、CodeMirrorエディタ
+- **ブラウザ内実行：** Python（Pyodide、WebAssembly）とJavaScriptをWeb Workerで実行し、各問題の例で判定
+- **デスクトップ：** Tauri 2（Rust）によるWindows・Macアプリ。MacはGitHub Actionsで署名・公証
+- **インフラ：** Cloudflare Workers（静的アセット）
+- **オープンソース：** ロードマップエンジン・問題文・実行ハーネスは[kitdino-tools](https://github.com/kaamilmubaraq/kitdino-tools)で公開
+- **近日公開：** 残りの問題と企業別の出題リスト
 
 ### [GoTranslate](https://github.com/kaamilmubaraq/GoTranslate)
 
